@@ -1,9 +1,9 @@
 import { notFound } from 'next/navigation';
+import { Suspense } from 'react';
 import { buscarCursoPorId} from '../data/cursos';
 import Link from 'next/link';
 
-export default async function Curso({ 
-    params }: { params: Promise<{ id: string }> }) {
+ async function Curso({ params }: { params: Promise<{ id: string }> }) {
 
     const { id } = await params
     const curso = buscarCursoPorId(id);
@@ -104,3 +104,10 @@ export default async function Curso({
     </article>
   );
 }
+
+export default async function CursoPage({ params }: { params: Promise<{ id: string }> }) {
+  return (
+    <Suspense fallback={<p className="p-6 text-zinc-500">Carregando curso...</p>}>
+      <Curso params={params} />
+    </Suspense>
+  );}

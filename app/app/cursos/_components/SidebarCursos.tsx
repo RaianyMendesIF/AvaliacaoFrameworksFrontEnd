@@ -1,6 +1,5 @@
 'use client';
 import { CURSOS_CADASTRADOS } from '../data/cursos';
-
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
