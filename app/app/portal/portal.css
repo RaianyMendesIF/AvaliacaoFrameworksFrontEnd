@@ -1,0 +1,102 @@
+:root {
+  --bg-pagina: #f4f6f8;
+  --bg-card: #ffffff;
+  --texto-principal: #1a1a1a;
+  --texto-secundario: #4a5568;
+  --cor-destaque: #2f9e41; /* Verde institucional IFMS */
+  --borda: #d1d5db;
+  --tamanho-base: 16px;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.app-container {
+  min-height: 100vh;
+  background-color: var(--bg-pagina);
+  color: var(--texto-principal);
+  font-size: var(--tamanho-base);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Preferência: Alto Contraste */
+.app-container.alto-contraste {
+  --bg-pagina: #000000;
+  --bg-card: #121212;
+  --texto-principal: #ffff00;
+  --texto-secundario: #ffffff;
+  --cor-destaque: #00ff00;
+  --borda: #ffff00;
+}
+
+/* Preferência: Fonte Ampliada */
+.app-container.fonte-ampliada {
+  --tamanho-base: 20px;
+}
+
+.barra-acessibilidade {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--bg-card);
+  border-bottom: 2px solid var(--cor-destaque);
+}
+
+.barra-controles {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn-acessibilidade {
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  font-size: 0.9em;
+  background-color: var(--bg-pagina);
+  color: var(--texto-principal);
+  border: 2px solid var(--cor-destaque);
+  border-radius: 6px;
+}
+
+.portal-main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.mural-avisos {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+.card-comunicado {
+  background-color: var(--bg-card);
+  border: 1px solid var(--borda);
+  border-left: 5px solid var(--cor-destaque);
+  border-radius: 6px;
+  padding: 1.25rem;
+}
+
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85em;
+  color: var(--texto-secundario);
+  margin-bottom: 0.5rem;
+}
+
+.badge-nivel {
+  font-weight: 700;
+  color: var(--cor-destaque);
+}
+
+.card-setor {
+  font-size: 0.9em;
+  color: var(--texto-secundario);
+  margin: 0.25rem 0 0.75rem;
+}
